@@ -4,11 +4,11 @@ export default function Footer() {
   return (
     <footer className={css.footer}>
       <div className={css.content}>
-        <p>© {new Date().getFullYear()} NoteHub. All rights reserved.</p>
+        <p>© 2026 NoteHub. All rights reserved.</p>
         <div className={css.wrap}>
-          <p>Developer: your name</p>
+          <p>Developer: Volodymyr</p>
           <p>
-            Contact us:
+            Contact us:{" "}
             <a href="mailto:student@notehub.app">student@notehub.app</a>
           </p>
         </div>

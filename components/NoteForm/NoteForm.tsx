@@ -1,9 +1,11 @@
+"use client";
+
 import { ErrorMessage, Field, Form, Formik, type FormikHelpers } from "formik";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import toast from "react-hot-toast";
 import * as Yup from "yup";
-import { createNote } from "../../lib/api/noteService";
-import { NOTE_TAGS, type NewNote } from "../../lib/api/note";
+import { createNote } from "@/lib/api";
+import { NOTE_TAGS, type NewNote } from "@/types/note";
 import css from "./NoteForm.module.css";
 
 interface NoteFormProps {

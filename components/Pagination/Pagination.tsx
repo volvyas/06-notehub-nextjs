@@ -1,3 +1,5 @@
+"use client";
+
 import type { ComponentType } from "react";
 import ReactPaginateModule, { type ReactPaginateProps } from "react-paginate";
 import css from "./Pagination.module.css";

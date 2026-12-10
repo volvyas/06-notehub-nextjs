@@ -1,7 +1,10 @@
+"use client";
+
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import toast from "react-hot-toast";
-import { deleteNote } from "../../services/noteService";
-import type { Note } from "../../../app/lib/api/note";
+import { deleteNote } from "@/lib/api";
+import type { Note } from "@/types/note";
+import Link from "next/link";
 import css from "./NoteList.module.css";
 
 interface NoteListProps {
@@ -30,6 +33,9 @@ export default function NoteList({ notes }: NoteListProps) {
           <p className={css.content}>{note.content}</p>
           <div className={css.footer}>
             <span className={css.tag}>{note.tag}</span>
+            <Link href={`/notes/${note.id}`} className={css.link}>
+              View details
+            </Link>
             <button
               className={css.button}
               onClick={() => mutation.mutate(note.id)}
